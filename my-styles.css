@@ -1,0 +1,495 @@
+
+/* TYPE STYLES */
+
+h1 {
+	font-family: "minute", sans-serif;
+	font-size: 90px;
+	color: #DACEC2; /* OFF WHITE */ /* = TITLE */
+}
+
+h2 {
+	font-family: "minute", sans-serif;
+	font-size: 48px;
+	padding-top: 50px;
+	color: #402A1D; /* DARK BROWN */ /* = SUBTITLE */
+}
+
+h3 {
+	font-family: "quicksand", sans-serif;
+	font-size: 24px;
+	font-weight: 200%; /* ADJUST */
+	color: #DACEC2; /* OFF WHITE */ /* = HEADER */
+}
+
+h4 {
+	font-family: "quicksand", sans-serif;
+	font-size: 20px;
+	line-height: 30px;
+	letter-spacing: 3%;
+	color: #DACEC2; /* OFF WHITE */ /* = SUBHEADER */
+}
+
+h5 {
+	font-family: "minute", sans-serif;
+	font-size: 40px;
+	text-align: center;
+	color: #402A1D; /* DARK BROWN */ /* = CALLOUTS */
+}
+
+h6 {
+	font-family: "quicksand", sans-serif;
+	font-size: 10px;
+	font-weight: lighter;
+	color: #DACEC2; /* OFF WHITE */ /* = COPYRIGHT */
+}
+
+body {
+	font-family: "quicksand"; sans-serif;
+	font-size: 16px;
+	line-height: 22.5px;
+	letter-spacing: 3%;
+	color: #DACEC2; /* OFF WHITE */
+}
+
+p {
+	font-family: "quicksand"; sans-serif;
+	font-size: 16px;
+	line-height: 22.5px;
+	letter-spacing: 3%;
+	color: #DACEC2; /* OFF WHITE */
+
+}
+
+.dark-brown {
+	color: #402A1D;
+}
+
+.off-white {
+	color: #DACEC2;
+}
+
+.dark-blue {
+	color: #373E4B;
+}
+
+.text-center {
+	text-align: center;
+}
+
+.text-weight {
+	font-weight: normal;
+}
+
+
+/* IMAGE STYLES */
+
+.container-full {
+	width: 100%;
+}
+
+.page-wrapper {
+	overflow: hidden;
+}
+
+
+
+/* BUTTON STYLES */
+
+.hero-classes-button {
+	background-color: #DACEC2;
+	padding: 16px;
+	font-family: "quicksand"; sans-serif
+	font-size: 16px;
+	line-height: 22.5px;
+	letter-spacing: 3%;
+	color: #402A1D; /* DARK BROWN */
+	text-decoration: none;
+	border-radius: 30px;
+	position: absolute;
+	top: 350px;
+}
+
+.faq-button {
+	background-color: #A69989; /* MED BROWN */
+	border: 3px solid;
+	border-color: #402A1D; /* DARK BROWN */
+	padding: 10px 25px;
+	margin-right: 12px;
+	text-decoration: none;
+	border-radius: 20px;
+	color: #402A1D;
+	font-weight: bold;
+}
+
+.provide-button {
+	background-color: #DACEC2; /* OFF WHITE */
+	color: #373E4B ; /* BLUE */
+	border-radius: 20px;
+	text-decoration: none;
+	padding: 11px;
+	position: absolute;
+}
+/*HOW TO MAKE BUTTONS CENTERED??*/
+
+
+
+
+/* NAV STYLES */
+
+.nav-menu {
+	font-family: "Quicksand", sans-serif;
+	font-size: 16px;
+	color: #DACEC2;
+	text-decoration: none;
+	list-style-type: none;
+}
+
+.nav-bar {
+	/*FOR POSITIONING*/
+	list-style-type: none;
+	display: flex;
+	gap: 58px;
+	margin-top: 25px;
+}
+
+.nav-background {
+	background-color: #402A1D; /* DARK BROWN */
+}
+
+.logo {
+	font-family: "minute"; sans-serif;
+	font-size: 36px;
+	text-decoration: none;
+}
+
+
+
+/* HERO STYLES */
+
+.header-home {
+	position: absolute;
+	width: 100vw;
+}
+
+.hero {
+	background-image: url(images/hero.jpg);
+	min-height: 100vh;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+
+}
+
+.hero-container {
+	position: relative;
+	text-align: center;
+	display: flex;
+	flex-direction: column;
+	justify-items: center;
+}
+
+.hero-centered {
+	position: static;
+	/*top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%);*/
+}
+
+.arrow-1 {
+	position: absolute;
+	bottom: 240px;
+	right: 16px;
+}
+
+.arrow-2 {
+	position: absolute;
+	bottom: 170px;
+	right: 16px;
+}
+
+.arrow-3 {
+	position: absolute;
+	bottom: 100px;
+	right: 16px;
+}
+
+.hero-classes-title1 {
+	position: absolute;
+	top: 100px;
+}
+
+.hero-classes-title2 {
+	position: absolute;
+	top: 200px;
+}
+
+.events {
+	color: #402A1D;
+	padding-top: 160px;
+}
+
+.events-hero-info {
+	 color: #402A1D;
+	 font-weight: normal;
+	 line-height: 32px;
+}
+
+/* HOW TO SIZE PROPERLY */
+.events-hero-main {
+	width: 410px;
+	border-radius: 100px;
+	position: relative;
+	z-index: 2;
+	top: 104px;
+	left: 221px;
+}
+
+.events-hero-two {
+	width: 314px;
+	border-radius: 100px;
+	position: relative;
+	z-index: 1;
+	top: 10px;
+	left: -420px;
+}
+
+.events-hero-three {
+	width: 314px;
+	border-radius: 110px;
+	position: relative;
+	z-index: 1;
+	top: -450px;
+	right: -550px;
+}
+
+.events-arrow-one {
+	position: relative;
+	bottom: -150px;
+}
+
+.events-arrow-two {
+	position: relative;
+	bottom: -230px;
+	left: -58px;
+}
+
+.events-arrow-three {
+	position: relative;
+	bottom: -310px;
+	left: -115px;
+}
+
+.about-title {
+	text-align: center;
+	color: #402A1D; /* BROWN */
+	padding-top: 60px;
+}
+
+.about-pot-one {
+	opacity: 10%;
+	position: absolute;
+	left: 500px;
+}
+
+.about-pot-two {
+	opacity: 10%;
+	position: absolute;
+}
+
+.about-pot-three {
+	opacity: 10%;
+	position: absolute;
+}
+
+
+
+
+/* WHAT CATCHES YOUR EYE STYLES */
+
+.organize {
+	display: flex;
+	flex-direction: row;
+}
+
+.rectangle-1 {
+	height: 638px;
+	width: 306px;
+	background: #402A1D;
+	border-radius: 160px;
+}
+
+.rectangle-2 {
+	height: 638px;
+	width: 306px;
+	background: #373E4B;
+	border-radius: 100px;
+}
+
+.rectangle-3 {
+	height: 638px;
+	width: 306px;
+	background: #402A1D;
+	border-radius: 60px;
+}
+
+.rectangle-4 {
+	height: 638px;
+	width: 306px;
+	background: #373E4B;
+}
+
+.grid {
+    display: grid; 
+    grid-template: 1fr 1fr / 1fr 1fr;
+}
+.elementB {
+    grid-area: 2 / 2 / span 1 / span 1;
+}
+
+
+
+
+/* CLASS SCHEDULE STYLES */
+
+.weekdays {
+	display: flex;
+	flex-direction: row;
+	list-style-type: none;
+	background-color: #373E4B; /* DARK BLUE */
+	padding-top: 15px;
+	padding-bottom: 15px;
+	padding-left: 60px;
+	gap: 150px;
+	border-radius: 10px;
+	color: #DACEC2; /* OFF WHITE */
+	font-weight: bold;
+}
+
+.rectangle {
+	width: 196px;
+	height: 607px;
+	background: #CDC1B4;
+	border-radius: 10px;
+	margin-bottom: 80px;
+}
+
+.blue-square {
+	width: 196px;
+	height: 143px;
+	background: #373E4B; /* DARK BLUE */
+	border-radius: 10px;
+	opacity: 100%;
+}
+
+
+
+
+/* TIPS BEFORE COMING STYLES */
+
+.img-padding {
+	width: 100%;
+	padding-top: 80px;
+	padding-bottom: 80px;
+	border-radius: 30%;
+}
+
+
+
+/* CANCELLATION OPTIONS STYLES */
+
+.longer-rectangle {
+	width: 306px;
+	height: 169px;
+	background: #373E4B; /* DARK BLUE */
+	margin-top: 46px;
+	margin-bottom: 46px;
+	border-radius: 30px;
+}
+
+.square-title {
+	padding-left: 26px;
+	padding-top: 30px;
+}
+
+.square-info {
+	padding-left: 26px;
+	/*HOW TO PUT THE TEXT UP A LITTLE BIT?? */
+}
+
+
+
+
+
+/* YOU CHOOSE, WE PROVIDE STYLES */
+
+.provide-title {
+	text-align: center;
+	color: #373E4B; /* BLUE */
+}
+
+.provide-rectangle {
+	background-color: #373E4B; /* BLUE */
+	width: 418px;
+	height: 564px;
+	margin-bottom: 40px;
+	margin-top: 40px;
+}
+
+
+
+
+
+
+
+
+/* HAVE ANY QUESTIONS? STYLES */
+
+.pottery {
+	padding-top: 60px;
+	padding-bottom: 50px;
+	padding-right: 15px;
+}
+
+
+
+
+/* FOOTER STYLES */
+
+.footer-logo {
+	font-family: "minute"; sans-serif;
+	font-size: 36px;
+	text-decoration: none;
+	padding-top: 46px;
+}
+
+.footer-padding {
+	padding-top: 46px;
+}
+
+
+
+
+
+/* ABOUT US PAGE STYLES */
+
+.quote {
+	display: flex;
+	flex-direction: row;
+}
+
+.our-story {
+	width: 100%;
+	border-radius: 50px 50px 50px 50px;
+	margin-top: 106px;
+}
+
+.map {
+	width: 100%;
+	border-radius: 50px;
+	align-items: center;
+	margin-bottom: 73px;
+}
+
+
+
+
