@@ -131,6 +131,21 @@ p {
 }
 /*HOW TO MAKE BUTTONS CENTERED??*/
 
+.learn-more-button {
+	text-decoration: none;
+	position: relative;
+	left: 82px;
+	bottom: -20px;
+}
+
+.firing-services-button {
+	text-decoration: none;
+	background-color: #402A1D; /* DARK BROWN */
+	border-radius: 15px;
+	color: #DACEC2; /* OFF WHITE */
+	padding: 10px;
+}
+
 
 
 
@@ -172,7 +187,7 @@ p {
 }
 
 .hero {
-	background-image: url(images/hero.jpg);
+	background-image: url(images/home-hero.jpg);
 	min-height: 100vh;
 	display: flex;
 	align-items: center;
@@ -316,6 +331,8 @@ p {
 	width: 306px;
 	background: #402A1D;
 	border-radius: 160px;
+	margin-bottom: 114px;
+	margin-top: 30px;
 }
 
 .rectangle-2 {
@@ -323,6 +340,8 @@ p {
 	width: 306px;
 	background: #373E4B;
 	border-radius: 100px;
+	margin-bottom: 114px;
+	margin-top: 30px;
 }
 
 .rectangle-3 {
@@ -330,12 +349,17 @@ p {
 	width: 306px;
 	background: #402A1D;
 	border-radius: 60px;
+	margin-bottom: 114px;
+	margin-top: 30px;
 }
 
 .rectangle-4 {
 	height: 638px;
 	width: 306px;
 	background: #373E4B;
+	border-radius: 10px;
+	margin-bottom: 114px;
+	margin-top: 30px;
 }
 
 .grid {
@@ -345,6 +369,8 @@ p {
 .elementB {
     grid-area: 2 / 2 / span 1 / span 1;
 }
+
+
 
 
 
@@ -373,13 +399,58 @@ p {
 	margin-bottom: 80px;
 }
 
-.blue-square {
+.blue-square-nine-am {
 	width: 196px;
 	height: 143px;
 	background: #373E4B; /* DARK BLUE */
 	border-radius: 10px;
 	opacity: 100%;
+	position: relative;
+	top: 45px;
 }
+
+.blue-square-twelve-pm {
+	width: 196px;
+	height: 143px;
+	background: #373E4B; /* DARK BLUE */
+	border-radius: 10px;
+	opacity: 100%;
+	position: relative;
+	top: 45px;
+}
+
+.blue-square-one-pm {
+	width: 196px;
+	height: 143px;
+	background: #373E4B; /* DARK BLUE */
+	border-radius: 10px;
+	opacity: 100%;
+	position: relative;
+	top: 240px;
+}
+
+.blue-square-six-pm {
+	width: 196px;
+	height: 143px;
+	background: #373E4B; /* DARK BLUE */
+	border-radius: 10px;
+	opacity: 100%;
+	position: relative;
+	top: 260px;
+}
+
+.availability {
+	position: relative;
+	top: -75px;
+	right: -165px;
+}
+
+.times-text {
+	font-weight: bold;
+	text-indent: 18px;
+	padding-top: 12px;
+}
+
 
 
 
@@ -392,6 +463,30 @@ p {
 	padding-bottom: 80px;
 	border-radius: 30%;
 }
+
+
+
+
+
+
+/* FIRING SERVICES STYLES */
+
+.kiln {
+	width: 595px;
+	padding: 88px 0px 88px 0px;
+	border-radius: 0px 135px 135px 0px;
+}
+
+.bullet-points {
+	color: #402A1D; /* DARK BROWN */
+	display: flex;
+	flex-direction: column;
+	gap: 9px;
+	list-style-type: none;
+}
+
+
+
 
 
 
@@ -466,6 +561,12 @@ p {
 	padding-top: 46px;
 }
 
+.footer-links {
+	margin-top: 46px;
+	/*display: flex;
+	flex-direction: column;*/
+}
+
 
 
 
@@ -481,6 +582,16 @@ p {
 	width: 100%;
 	border-radius: 50px 50px 50px 50px;
 	margin-top: 106px;
+}
+
+.home-our-story {
+	position: relative;
+	left: 100px;
+	top: 50px;
+	width: 100%;
+	border-radius: 50px;
+	max-height: 362px;
+	max-width: 637px;
 }
 
 .map {
