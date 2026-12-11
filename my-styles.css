@@ -19,6 +19,7 @@ h3 {
 	font-size: 24px;
 	font-weight: 200%; /* ADJUST */
 	color: #DACEC2; /* OFF WHITE */ /* = HEADER */
+	margin-bottom: 10px;
 }
 
 h4 {
@@ -243,13 +244,13 @@ p {
 }
 
 .hero-classes-title1 {
-	position: absolute;
-	top: 100px;
+	margin-top: ;
+	/*top: 100px;*/
 }
 
 .hero-classes-title2 {
-	position: absolute;
-	top: 200px;
+	margin-top: ;
+	/*top: 200px;*/
 }
 
 .events {
@@ -261,6 +262,12 @@ p {
 	 color: #402A1D;
 	 font-weight: normal;
 	 line-height: 32px;
+}
+
+.hero-background {
+	background: url(images/classes-hero.jpg);
+	min-height: 80vh;
+	background-size: cover;
 }
 
 /* HOW TO SIZE PROPERLY */
@@ -600,23 +607,27 @@ p {
 
 .carousel-container {
 	position: relative;
-    display: flex;
+    /*display: flex;*/
     align-items: center;
     width: 100%;
 }
 
 .carousel {
-	display: flex;
-	flex-direction: row;
-	transition: transform 0.5s ease;
-	box-sizing: border-box;
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    flex: 0 0 100%;
+    transition: transform 0.5s ease;
+    box-sizing: border-box;
 }
 
-/*.carousel .col-lg-3 {
+.carousel .col .col-lg-3 {
     flex: 0 0 25%;
+    width: 25%;
     max-width: 25%;
+    min-width: 25%;
     box-sizing: border-box;
-}*/
+}
 
 .carousel-viewport {
 	width: 100%;
